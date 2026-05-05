@@ -1,0 +1,14 @@
+! Données physiques
+0.00001 ! Valeur de Kappa
+0. ! Valeur de C0
+1. ! Valeur de C1
+0.001 ! Valeur de L
+0.0005 ! Valeur de D
+1.0 ! Valeur de alpha
+! Données de la simulation
+100 ! Valeur de Nx
+50 ! Valeur de Ny
+1.0 ! Valeur de CFL
+0.3 ! Valeur de R
+
+
