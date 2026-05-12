@@ -82,6 +82,8 @@ Where each file correspond to a timestep
 
 ### Visualizing with ParaView
 
+Open Paraview, by running in bash:
+
 ```bash
 paraview &
 ```
@@ -169,7 +171,7 @@ v = alpha
 ## Tips
 
 * Start with simple cases (pure diffusion or advection) to validate results
-* Use ParaView filters (e.g., slice, contour) for better analysis
+* Use ParaView filters for better analysis
 * Export profiles to compare with analytical solutions
 
 ---
